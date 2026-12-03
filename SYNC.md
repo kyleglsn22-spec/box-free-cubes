@@ -42,3 +42,4 @@ mark the README accordingly.
 | Date | Lab commit | Brought over |
 | --- | --- | --- |
 | 2026-12-03 | `650bc5f` | initial spin-out: 12/14/16-cube Lean proofs, doubling lemma, no affine-box-free block for `k ≥ 10` (Lean) and `k = 9` (written), two-axis doubling (written, lab PR 4208), 17-cube reduction logs (lab PR 3972), paper draft (lab PR 4209) |
+| 2026-12-03 | same edit in the lab | removed a personal-communication conjecture citation (pending permission to cite) from `paper/draft.md` and `proofs/two-axis.md`, same edit as the lab |
