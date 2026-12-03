@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use these results, please cite this repository, and Alm and Miller for the problem."
+title: "Box-free cubes: a box-free 16-cube and the limits of doubling (Lean 4 proofs and data)"
+type: software
+authors:
+  - given-names: "Christopher"
+    family-names: "Gilson"
+  - given-names: "Ben"
+    family-names: "Bailey"
+    alias: "RocketSloth"
+repository-code: "https://github.com/kyleglsn22-spec/box-free-cubes"
+license: Apache-2.0
+date-released: 2026-12-03
+keywords:
+  - Lean 4
+  - mathlib
+  - formal verification
+  - extremal combinatorics
+  - grid colouring
+  - box-free colourings
+references:
+  - type: article
+    title: "Constructive and computational methods for extremal and near-extremal box colorings"
+    authors:
+      - family-names: "Alm"
+        given-names: "Jeremy F."
+      - family-names: "Miller"
+        given-names: "Alex"
+    identifiers:
+      - type: other
+        value: "arXiv:2611.19635"
