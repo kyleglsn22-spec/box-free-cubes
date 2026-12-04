@@ -19,6 +19,9 @@ results only. Copy something here only after it has been **merged in the lab and
 | `proofs/counting.md`, `proofs/two-axis.md`, `proofs/two_axis_probe.py` | `explorer/box-free/doubling/counting.md`, `two-axis.md`, `two_axis.py` | relative paths fixed |
 | `proofs/doubling.md` | `explorer/box-free/doubling/README.md` (proof section only) | shortened |
 | `computations/c4-check/c4chunk.py`, `logs/` | `explorer/box-free/extend/c4chunk.py`, `explorer/box-free/logs/c4-chunk-*.jsonl` | none |
+| `proofs/stability/bf9.md`, `lemma2_check.py` | `explorer/box-free/stability/README.md` (proof sections only), `lemma2_check.py` | links to lab-only scripts made absolute |
+| `proofs/stability/bf94.md` and its scripts/log | `explorer/box-free/stability/BF94.md`, `bf94_check.py`, `bf94_check.log`, `bf94_sharp93.py` | renamed; links to the lab's tournament files made absolute |
+| `proofs/cube95/` | `explorer/box-free/cube95/` | links to lab-only files made absolute |
 | `paper/draft.md` | `papers/box-free-cubes/draft.md` | none (its appendix paths refer to the lab repository) |
 
 ## How to sync
@@ -43,3 +46,4 @@ mark the README accordingly.
 | --- | --- | --- |
 | 2026-12-03 | `650bc5f` | initial spin-out: 12/14/16-cube Lean proofs, doubling lemma, no affine-box-free block for `k ≥ 10` (Lean) and `k = 9` (written), two-axis doubling (written, lab PR 4208), 17-cube reduction logs (lab PR 3972), paper draft (lab PR 4209) |
 | 2026-12-03 | same edit in the lab | removed a personal-communication conjecture citation (pending permission to cite) from `paper/draft.md` and `proofs/two-axis.md`, same edit as the lab |
+| 2026-12-04 | `82e1645` | BF-9 (lab PR 4582), BF-10 and BF-11 (lab PR 4593), all written proofs with internal audit passed |
