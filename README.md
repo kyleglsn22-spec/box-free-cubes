@@ -21,7 +21,7 @@ posted by GitHub user Jac0xb.
 | A box-free colouring of `[16]³` exists (and so of `[n]³` for every `n ≤ 16`) | **Lean-checked**: the kernel checks all 1,728,000 boxes of an explicit colouring | `BoxFreeCubes/Cube16.lean`, `data/cube16.txt` |
 | Box-free 12-cube and 14-cube (found earlier, by symmetric SAT searches) | **Lean-checked** | `BoxFreeCubes/Cube12.lean`, `Cube14.lean` |
 | **Doubling lemma**: if `f : [k]³ → 𝔽₂` is affine on no box, then `f(x mod k, y mod k, z mod k) + [x ≥ k] + [y ≥ k] + [z ≥ k]` is box-free on `[2k]³` | **Lean-checked**, every `k ≥ 1` | `BoxFreeCubes/Doubling.lean`, `proofs/doubling.md` |
-| **Doubling stops at 16**: no `f : [k]³ → 𝔽₂` with `k ≥ 9` is affine on no box | `k ≥ 10`: **Lean-checked**. `k = 9`: written proof (determinant / Barba), internal audit passed, **not formalised** | `BoxFreeCubes/NoAffine10.lean`, `proofs/counting.md` |
+| **Doubling stops at 16**: no `f : [k]³ → 𝔽₂` with `k ≥ 9` is affine on no box | **Lean-checked** (`k ≥ 10` by counting; `k = 9` by the determinant step, Barba's bound) | `BoxFreeCubes/NoAffine10.lean`, `NoAffine9.lean`, `proofs/counting.md` |
 | **Two-axis doubling also stops at 16**: no box-free cube of side `≥ 18` is doubled on two of its axes | Written proof, internal audit passed, **not formalised** | `proofs/two-axis.md` |
 | No box-free 17-cube contains a doubled 16-cube | **Computer-verified** (512 SAT cases, all unsatisfiable; solver verdicts, no proof certificates yet) | `computations/c4-check/` |
 | Two non-doubled 16-cubes (grown from doubled 14- and 12-cubes) | Checked by brute force (not in Lean) | `data/cube16_grown_from_14.txt`, `data/cube16_grown_from_12.txt` |

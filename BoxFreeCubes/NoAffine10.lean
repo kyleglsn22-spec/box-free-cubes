@@ -15,7 +15,7 @@ The doubling construction of `BoxFreeCubes/Cube16.lean` turns an `f : [k]³ → 
 **affine on no box** into a box-free `2k`-cube. This file proves the counting half of BF-6:
 such an `f` satisfies `k·⌊k²/4⌋ ≥ ⌊(k − 4)·k·(k − 1)/2⌋`, so none exists for `k = 10`, and (since
 the property passes to sub-cubes) none exists for any `k ≥ 10`. The case `k = 9` (Barba's
-determinant bound) is out of scope.
+determinant bound) is in `BoxFreeCubes/NoAffine9.lean`.
 
 ## Definitions and how they map to `counting.md`
 

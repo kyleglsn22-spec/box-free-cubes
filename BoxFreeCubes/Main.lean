@@ -4,6 +4,7 @@ import BoxFreeCubes.Cube14
 import BoxFreeCubes.Cube16
 import BoxFreeCubes.Doubling
 import BoxFreeCubes.NoAffine10
+import BoxFreeCubes.NoAffine9
 
 /-!
 # Main theorems
@@ -38,6 +39,10 @@ theorem doubling : DoublingStatement := fun _ hk f hf => double_boxFree hk f hf
 theorem no_affine_box_free_10 : NoAffineBoxFree10Statement := fun _ hk =>
   NoAffine10.no_affineBoxFree hk
 
+/-- **Doubling stops at 16**: no affine-box-free block for any `k ≥ 9`. -/
+theorem no_affine_box_free_9 : NoAffineBoxFree9Statement := fun _ hk =>
+  NoAffine9.no_affineBoxFree_ge9 hk
+
 end BoxFreeCubes
 
 #print axioms BoxFreeCubes.boxFree_cube_16
@@ -46,3 +51,4 @@ end BoxFreeCubes
 #print axioms BoxFreeCubes.boxFree_cube_14
 #print axioms BoxFreeCubes.doubling
 #print axioms BoxFreeCubes.no_affine_box_free_10
+#print axioms BoxFreeCubes.no_affine_box_free_9
