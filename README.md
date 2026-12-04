@@ -25,6 +25,9 @@ posted by GitHub user Jac0xb.
 | **Two-axis doubling also stops at 16**: no box-free cube of side `≥ 18` is doubled on two of its axes | Written proof, internal audit passed, **not formalised** | `proofs/two-axis.md` |
 | No box-free 17-cube contains a doubled 16-cube | **Computer-verified** (512 SAT cases, all unsatisfiable; solver verdicts, no proof certificates yet) | `computations/c4-check/` |
 | Two non-doubled 16-cubes (grown from doubled 14- and 12-cubes) | Checked by brute force (not in Lean) | `data/cube16_grown_from_14.txt`, `data/cube16_grown_from_12.txt` |
+| **BF-9**: every C4-free 20 × 20 0/1 matrix with at least 95 ones embeds in `PG(2,4)` (the 95 case is new as far as we know; 96 is Damásdi–Héger–Szőnyi) | Written proof, internal audit passed, **not formalised** | `proofs/stability/bf9.md` |
+| **BF-11**: the same with at least 94 ones; sharp, a 93-one matrix does not embed | Written proof plus two small enumerations (exact cover twice, SAT once), internal audit passed, **not formalised** | `proofs/stability/bf94.md` |
+| **BF-10**: in a box-free 20-cube some slot matrix has at most 94 ones (a step toward "no box-free 20-cube") | Written proof plus a short exact computation, internal audit passed, **not formalised** | `proofs/cube95/README.md` |
 
 In the notation of Alm and Miller, `m(n)` is the least number of monochromatic boxes in a colouring of `[n]³`.
 The 16-cube gives `m(n) = 0` for every `n ≤ 16`.
