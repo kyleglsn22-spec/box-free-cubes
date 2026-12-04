@@ -66,10 +66,13 @@ of `[2k]³`. -/
 def DoublingStatement : Prop :=
   ∀ (k : Nat) (hk : 0 < k) (f : Fin k → Fin k → Fin k → Bool), AffineBoxFree f → BoxFree (double hk f)
 
-/-- **Doubling stops (counting half).** No `f : [k]³ → 𝔽₂` with `k ≥ 10` is affine on no box.
-(The case `k = 9`, which completes "doubling stops at 16", is a written proof in
-`proofs/counting.md`; it is not formalised here.) -/
+/-- **Doubling stops (counting half).** No `f : [k]³ → 𝔽₂` with `k ≥ 10` is affine on no box. -/
 def NoAffineBoxFree10Statement : Prop :=
   ∀ k : Nat, 10 ≤ k → ¬ ∃ f : Fin k → Fin k → Fin k → Bool, AffineBoxFree f
+
+/-- **Doubling stops at 16.** No `f : [k]³ → 𝔽₂` with `k ≥ 9` is affine on no box, so doubling
+gives box-free cubes of side at most 16 (`proofs/counting.md`, with the `k = 9` determinant step). -/
+def NoAffineBoxFree9Statement : Prop :=
+  ∀ k : Nat, 9 ≤ k → ¬ ∃ f : Fin k → Fin k → Fin k → Bool, AffineBoxFree f
 
 end BoxFreeCubes.Spec
