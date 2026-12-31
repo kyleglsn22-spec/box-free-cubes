@@ -5,8 +5,8 @@ Colour every cell of the grid `[n]³ = {0,…,n−1}³` red or blue. A **box** i
 has all eight cells the same colour.
 
 **Question** (J. F. Alm and A. Miller, arXiv:2611.19635): what is the largest `n` for which `[n]³` has a
-box-free colouring? They proved `n ≤ 20` and found colourings up to `n = 10`; a box-free 11-cube was then
-posted by GitHub user Jac0xb.
+box-free colouring? They proved `n ≤ 20` and found colourings up to `n = 10`. Box-free 11- and 12-cubes were then
+posted by others (see Credits).
 
 **This repository shows `n ≥ 16`.** So the answer is somewhere from 16 to 20.
 
@@ -91,8 +91,11 @@ current record and this repository is behind.
 
 - The problem, the upper bound 20 and the colourings up to 10 are due to J. F. Alm and A. Miller
   (arXiv:2611.19635).
-- The first box-free 11-cube is due to GitHub user Jac0xb (`alm-miller-box-free-colorings-lean`).
-- The 12-, 14- and 16-cubes, the doubling lemma and the results on its limits are ours: Christopher
+- The first box-free 11-cube is due to V. Genkin (Zenodo preprint doi:10.5281/zenodo.24397815, 20 November 2026);
+  another, with a Lean proof, was posted by GitHub user Jac0xb (`alm-miller-box-free-colorings-lean`, 28 November).
+- The first box-free 12-cubes are due to Trit3 (trit3.com/research, 22 November 2026). Our 12-cube was found
+  independently a week later (29 November); earlier versions of this repository wrongly called it the first.
+- The 14- and 16-cubes, the doubling lemma and the results on its limits are ours: Christopher
   Gilson, with AI assistance (Claude, Anthropic), including an in-house audit process in which a separate
   AI session re-derives each proof and re-runs each computation. Ben Bailey (RocketSloth) ran helper search
   chunks. See the paper's acknowledgements.
