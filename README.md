@@ -91,7 +91,7 @@ current record and this repository is behind.
 
 - The problem, the upper bound 20 and the colourings up to 10 are due to J. F. Alm and A. Miller
   (arXiv:2611.19635).
-- The first box-free 11-cube is due to V. Genkin (Zenodo preprint doi:10.5281/zenodo.24397815, 20 November 2026);
+- The earliest box-free 11-cube we know of is due to V. Genkin (Zenodo preprint doi:10.5281/zenodo.24397815, 20 November 2026);
   another, with a Lean proof, was posted by GitHub user Jac0xb (`alm-miller-box-free-colorings-lean`, 28 November).
 - The first box-free 12-cubes are due to Trit3 (trit3.com/research, 22 November 2026). Our 12-cube was found
   independently a week later (29 November); earlier versions of this repository wrongly called it the first.
