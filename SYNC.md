@@ -49,3 +49,4 @@ mark the README accordingly.
 | 2026-12-03 | same edit in the lab | removed a personal-communication conjecture citation (pending permission to cite) from `paper/draft.md` and `proofs/two-axis.md`, same edit as the lab |
 | 2026-12-04 | `82e1645` | BF-9 (lab PR 4582), BF-10 and BF-11 (lab PR 4593), all written proofs with internal audit passed |
 | 2026-12-04 | `26ab89e` | BF-6 at `k = 9` in Lean (lab PR 4598, internal audit passed): "doubling stops at 16" is now fully Lean-checked |
+| 2026-12-31 | `236e1f6` | priority correction (lab PR 4613): earlier 11-cube by Genkin and 12-cubes by Trit3 credited in `README.md` and `paper/draft.md` |
